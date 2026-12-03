@@ -50,6 +50,8 @@ select,input,textarea{font:inherit;color:var(--ink);background:#0f1330;border:1p
 .tag{position:absolute;top:14px;left:14px;background:#0b0e22aa;border:1px solid #ffffff22;padding:3px 11px;border-radius:999px;font-size:.78rem;font-weight:700}
 .credit{position:absolute;right:14px;bottom:14px;max-width:calc(100% - 28px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:#0b0e22d9;border:1px solid #ffffff33;border-radius:999px;padding:4px 9px;color:#f3f3f8;text-decoration:none;font-size:.68rem}
 .credit:hover{color:#fff;background:#0b0e22}
+.adventure-meta{color:var(--ember2);font-size:.88rem;font-weight:700;margin-top:8px}
+.adventure-note{margin-top:22px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#ffffff08;color:var(--muted)}
 .body{padding:16px 20px 20px;display:flex;flex-direction:column;gap:4px;flex:1}
 .car h3{font-size:1.3rem}
 .price{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.7rem;color:var(--ember2);margin-top:6px}
@@ -85,7 +87,7 @@ label{display:grid;gap:4px;font-weight:600;font-size:.9rem}
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#top">VELT<i>R</i>IX</a>
-  <div class="links"><a class="h" href="#fleet">Fleet</a><a class="h" href="#why">Why us</a><a class="h" href="#terms">Requirements</a><a class="btn btn-wa" id="navWa" href="https://wa.me/254101458024?text=Hello%20VELTRIX%20Luxury%20Car%20Rental%2C%20I%20have%20a%20question%20about%20renting%20a%20car." target="_blank" rel="noopener" style="padding:9px 16px">WhatsApp</a></div>
+  <div class="links"><a class="h" href="#fleet">Fleet</a><a class="h" href="#adventure">Adventure</a><a class="h" href="#why">Why us</a><a class="h" href="#terms">Requirements</a><a class="btn btn-wa" id="navWa" href="https://wa.me/254101458024?text=Hello%20VELTRIX%20Luxury%20Car%20Rental%2C%20I%20have%20a%20question%20about%20renting%20a%20car." target="_blank" rel="noopener" style="padding:9px 16px">WhatsApp</a></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
@@ -102,6 +104,30 @@ label{display:grid;gap:4px;font-weight:600;font-size:.9rem}
   <div class="bar"><div id="chips" role="group" aria-label="Filter by type" style="display:flex;gap:8px;flex-wrap:wrap"></div>
     <label class="cc">Also show in <select id="ccy"></select></label></div>
   <div class="grid" id="list"></div>
+</div></section>
+
+<section class="s" id="adventure"><div class="wrap">
+  <h2>Desert &amp; Adventure</h2>
+  <p class="sub">Looking for more than a city drive? Ask us about sand-capable 4x4 rentals and desert or track activities. We'll confirm actual availability, prices and requirements before you book.</p>
+  <div class="grid">
+    <article class="car">
+      <div class="pic" style="--glow:#9aa3b544"><span class="tag">Illustrative photo</span><img src="assets/mercedes-g63.jpg" alt="Mercedes-AMG G63, illustrative photo for eligible 4x4 enquiries" loading="lazy" decoding="async"><a class="credit" href="https://commons.wikimedia.org/wiki/File:Mercedes-Benz_G63_AMG_(W463)_front.JPG" target="_blank" rel="noopener" aria-label="Photo by Tokumeigakarinoaoshima, CC0; view source and license">Tokumeigakarinoaoshima · CC0</a></div>
+      <div class="body"><h3>Sand-capable 4x4s</h3><p class="sub">Ask which vehicles are suitable and available for permitted desert routes.</p><p class="adventure-meta">Availability and pricing on enquiry</p><a class="btn btn-wa" id="adventure4x4" href="https://wa.me/254101458024?text=Hello%20VELTRIX%20Luxury%20Car%20Rental%2C%20I'm%20interested%20in%20sand-capable%204x4%20rentals.%20Please%20share%20availability%2C%20prices%2C%20requirements%20and%20any%20safety%20information." target="_blank" rel="noopener">Ask about 4x4s</a></div>
+    </article>
+    <article class="car">
+      <div class="pic" style="--glow:#ffb06744"><span class="tag">Illustrative photo</span><img src="assets/dune-buggy.jpg" alt="Dune buggy in desert dunes, illustrative activity photo" loading="lazy" decoding="async"><a class="credit" href="https://commons.wikimedia.org/wiki/File:Dune_Buggy_at_Huacachina_(7136152157).jpg" target="_blank" rel="noopener" aria-label="Photo by Alex Proimos, CC BY 2.0; view source and license">Alex Proimos · CC BY 2.0</a></div>
+      <div class="body"><h3>Dune buggy rides</h3><p class="sub">Ask about guided desert rides, session times and included safety gear.</p><p class="adventure-meta">Availability and pricing on enquiry</p><a class="btn btn-wa" id="adventureBuggy" href="https://wa.me/254101458024?text=Hello%20VELTRIX%20Luxury%20Car%20Rental%2C%20I'm%20interested%20in%20a%20guided%20dune%20buggy%20ride.%20Please%20share%20availability%2C%20prices%2C%20requirements%20and%20any%20safety%20information." target="_blank" rel="noopener">Ask about dune buggies</a></div>
+    </article>
+    <article class="car">
+      <div class="pic" style="--glow:#f2c14e44"><span class="tag">Illustrative photo</span><img src="assets/quad-bikes.jpg" alt="Quad bikes at an adventure camp, illustrative activity photo" loading="lazy" decoding="async"><a class="credit" href="https://commons.wikimedia.org/wiki/File:Desert_Bikes.jpg" target="_blank" rel="noopener" aria-label="Photo by Shammi Choudary, CC BY-SA 4.0; view source and license">Shammi Choudary · CC BY-SA 4.0</a></div>
+      <div class="body"><h3>Quad bikes &amp; ATVs</h3><p class="sub">Ask about guided rides, duration, age requirements and protective equipment.</p><p class="adventure-meta">Availability and pricing on enquiry</p><a class="btn btn-wa" id="adventureAtv" href="https://wa.me/254101458024?text=Hello%20VELTRIX%20Luxury%20Car%20Rental%2C%20I'm%20interested%20in%20quad%20bikes%20or%20ATV%20rides.%20Please%20share%20availability%2C%20prices%2C%20requirements%20and%20any%20safety%20information." target="_blank" rel="noopener">Ask about quad bikes</a></div>
+    </article>
+    <article class="car">
+      <div class="pic" style="--glow:#7ddc5c44"><span class="tag">Illustrative photo</span><img src="assets/go-kart.jpg" alt="Go-kart with Honda engine, illustrative activity photo" loading="lazy" decoding="async"><a class="credit" href="https://commons.wikimedia.org/wiki/File:Go-kart_with_Honda_engine.jpg" target="_blank" rel="noopener" aria-label="Photo by Syced, CC0; view source and license">Syced · CC0</a></div>
+      <div class="body"><h3>Go-karting</h3><p class="sub">Ask about available tracks, session times and height or age requirements.</p><p class="adventure-meta">Availability and pricing on enquiry</p><a class="btn btn-wa" id="adventureKart" href="https://wa.me/254101458024?text=Hello%20VELTRIX%20Luxury%20Car%20Rental%2C%20I'm%20interested%20in%20go-karting.%20Please%20share%20availability%2C%20prices%2C%20requirements%20and%20any%20safety%20information." target="_blank" rel="noopener">Ask about go-karting</a></div>
+    </article>
+  </div>
+  <p class="adventure-note">Desert driving is only for eligible vehicles on permitted routes and subject to the rental terms, insurance and local rules. A standard road-rental booking does not automatically include dune driving.</p>
 </div></section>
 
 <section class="s" id="why" style="padding-top:8px"><div class="wrap">
@@ -238,6 +264,11 @@ $("ccy").onchange = e => { ccy = e.target.value; render(); };
 
 const hello = link(`Hello ${BUSINESS_NAME}, I have a question about renting a car.`);
 ["navWa","heroWa","finalWa","floatWa"].forEach(id => $(id).href = hello);
+const adventureMessage = item => link(`Hello ${BUSINESS_NAME}, I'm interested in ${item}. Please share availability, prices, requirements and any safety information.`);
+$("adventure4x4").href = adventureMessage("sand-capable 4x4 rentals");
+$("adventureBuggy").href = adventureMessage("a guided dune buggy ride");
+$("adventureAtv").href = adventureMessage("quad bikes or ATV rides");
+$("adventureKart").href = adventureMessage("go-karting");
 if (INSTAGRAM_URL) { $("ig").href = INSTAGRAM_URL; $("ig").hidden = false; }
 $("termList").innerHTML = TERMS.map(t => `<li>${t}</li>`).join("");
 $("yr").textContent = new Date().getFullYear();
