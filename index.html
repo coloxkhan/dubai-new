@@ -81,18 +81,73 @@ label{display:grid;gap:4px;font-weight:600;font-size:.9rem}
 .total{background:#0f1330;border-radius:10px;padding:12px 14px;display:flex;justify-content:space-between;font-weight:700;gap:10px}
 .small{font-size:.8rem;color:var(--muted)}
 @media(max-width:640px){.links a.h{display:none}.cc{margin-left:0;width:100%}}
+:root{--night:#f5f5f0;--panel:#fff;--line:#e4e6df;--ink:#17231e;--muted:#69756f;--ember:#1e5744;--ember2:#b18848;--wa:#25c26a}
+body{background:var(--night);color:var(--ink)}
+.announcement{background:#173f32;color:#eaf1ec;font-size:.73rem;font-weight:800;letter-spacing:.1em;padding:8px 0;text-align:center}
+nav{background:#f5f5f0ee;border-bottom-color:var(--line)}
+.logo i{color:var(--ember)}
+.links a{color:#526159}
+.links a:hover{color:var(--ember)}
+.links .btn-wa{color:#05210f}
+.hero{background:linear-gradient(90deg,#0b1713e8 0%,#0b1713a6 52%,#0b171344 100%),url("assets/mercedes-g63-clean.jpg") center 52%/cover no-repeat;padding:116px 0 150px}
+.hero h1{max-width:11ch;font-size:clamp(2.8rem,7vw,5.6rem)}
+.hero p{color:#f3f5f1;max-width:48ch}
+.hero .eyebrow{font-size:.76rem;letter-spacing:.16em;font-weight:800;color:#e5c994;margin-bottom:16px}
+.hero .cta{margin-bottom:28px}
+.sky{display:none}
+.btn{border-radius:999px}
+.btn-wa{background:var(--ember);color:#fff}
+.btn-wa:hover{filter:brightness(1.12)}
+.btn-ghost{background:#ffffff16;color:#fff;border:1px solid #ffffff77}
+.finder{display:grid;grid-template-columns:minmax(180px,1.3fr) minmax(150px,.8fr) auto;align-items:end;gap:12px;max-width:780px;padding:16px;background:#fff;border-radius:18px;box-shadow:0 18px 50px #06120d44}
+.finder label{color:#66726b;font-size:.76rem;font-weight:700}
+.finder input,.finder select{margin-top:5px;background:#f7f8f5;border-color:#e4e6df;color:#17231e;min-height:48px}
+.finder .btn{min-height:48px;white-space:nowrap}
+section.s{padding:68px 0}
+.chip{background:#fff;color:#445149;border-color:var(--line)}
+.chip[aria-pressed=true]{background:var(--ember);border-color:var(--ember);color:#fff}
+.car{background:#fff;border-color:var(--line);box-shadow:0 8px 26px #18251d0a}
+.pic{background:radial-gradient(ellipse at 50% 85%,var(--glow) 0%,#ffffff00 70%),linear-gradient(180deg,#f3f4f0,#e9ece7)}
+.tag{background:#14231cdd;border-color:#ffffff30;color:#fff}
+.price{color:var(--ember)}
+.price small,.loc{color:var(--muted)}
+.adventure-note{background:#fff;border-color:var(--line);color:var(--muted)}
+.why div,.step{background:#fff;border-color:var(--line)}
+.why p,.step p{color:var(--muted)}
+.ic{background:#1e574414;color:var(--ember)}
+.terms li{color:#35423a;border-color:var(--line)}
+.terms li::before{color:var(--ember)}
+.final{background:linear-gradient(135deg,#174331,#31745a)}
+footer{border-color:var(--line);color:var(--muted)}
+.float{background:var(--ember);color:#fff}
+.small{color:var(--muted)}
+@media(max-width:640px){
+  .hero{padding:86px 0 92px;background-position:58% center}
+  .hero h1{font-size:clamp(2.6rem,12vw,4rem)}
+  .finder{grid-template-columns:1fr 1fr;padding:12px}
+  .finder label:first-child{grid-column:1/-1}
+  .finder .btn{grid-column:1/-1;width:100%}
+  section.s{padding:52px 0}
+}
 </style>
 </head>
 <body>
+<div class="announcement"><div class="wrap">VELTRIX · LUXURY &amp; ADVENTURE CAR HIRE IN DUBAI</div></div>
 <nav><div class="wrap">
   <a class="logo" href="#top">VELT<i>R</i>IX</a>
   <div class="links"><a class="h" href="#fleet">Fleet</a><a class="h" href="#adventure">Adventure</a><a class="h" href="#why">Why us</a><a class="h" href="#terms">Requirements</a><a class="btn btn-wa" id="navWa" href="#" target="_blank" rel="noopener" style="padding:9px 16px">WhatsApp</a></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
+  <p class="eyebrow">YOUR DUBAI DRIVE, YOUR WAY</p>
   <h1>Drive Dubai in something unforgettable.</h1>
   <p>Supercars, luxury SUVs and executive sedans, delivered to your hotel or the airport. Choose your car and book in one WhatsApp message.</p>
   <div class="cta"><a class="btn btn-wa" href="#fleet">Choose your car</a><a class="btn btn-ghost" id="heroWa" href="#" target="_blank" rel="noopener">Ask us a question</a></div>
+  <form class="finder" id="finder">
+    <label for="carSearch">Find your drive<input id="carSearch" type="search" placeholder="Search a car or category"></label>
+    <label for="carType">Vehicle type<select id="carType"></select></label>
+    <button class="btn btn-wa" type="submit">Browse cars <span aria-hidden="true">→</span></button>
+  </form>
 </div>
 <svg class="sky" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b0e22" d="M0 140V96h40V84h30v12h30V70h24v26h36V88h28v8h40V60h18v36h30V78h22v18h50V50h14V30l6-24 6 24v20h14v46h40V80h30v16h34V64h20v32h40V90h28v6h50V72h24v24h40V84h30v12h36V58h18v38h40V76h28v20h50V88h30v8h40V66h22v30h44V82h30v14h40V70h26v26h44V90h30v50z"/></svg>
 </header>
@@ -225,9 +280,11 @@ function local(v){ const x = sig2(v * rates[ccy]);
   try { return new Intl.NumberFormat("en-US",{style:"currency",currency:ccy,maximumFractionDigits:0}).format(x); } catch(e){ return `${ccy} ${n(x)}`; } }
 const localLine = c => (ccy === "AED" || !rates[ccy]) ? "" : `≈ ${local(c.min)}–${local(c.max)}${c.plus ? "+" : ""}`;
 
+let searchQuery = "";
 function render(){
   $("chips").innerHTML = types.map(t => `<button class="chip" aria-pressed="${t===active}" data-t="${t}">${t}</button>`).join("");
-  $("list").innerHTML = CARS.filter(c => active==="All" || c.type===active).map(c => `
+  const matches = CARS.filter(c => (active==="All" || c.type===active) && (!searchQuery || `${c.name} ${c.type}`.toLowerCase().includes(searchQuery)));
+  $("list").innerHTML = matches.length ? matches.map(c => `
     <article class="car">
       <div class="pic" style="--glow:${c.color}44"><span class="tag">${c.type} · illustrative</span><img src="${c.image}" alt="${c.name} (illustrative photo)" loading="lazy" decoding="async"></div>
       <div class="body">
@@ -236,7 +293,7 @@ function render(){
         <div class="loc">${localLine(c)}</div>
         <button class="btn btn-wa" data-car="${c.name}">Book on WhatsApp</button>
       </div>
-    </article>`).join("");
+    </article>`).join("") : `<p class="sub">No cars match that search. Try another name or choose a different type.</p>`;
 }
 const link = t => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t)}`;
 function days(){ const a = new Date($("from").value), b = new Date($("to").value);
@@ -245,7 +302,15 @@ function total(){ const d = days();
   $("dt").textContent = d ? `${d} day${d>1?"s":""} from AED ${n(cur.min)}/day` : "Select dates";
   $("tt").textContent = d ? `from AED ${n(d*cur.min)}` : ""; }
 
-$("chips").onclick = e => { const b = e.target.closest("[data-t]"); if(b){ active = b.dataset.t; render(); } };
+$("chips").onclick = e => { const b = e.target.closest("[data-t]"); if(b){ active = b.dataset.t; searchQuery = ""; $("carSearch").value = ""; $("carType").value = active; render(); } };
+$("carType").innerHTML = types.map(t => `<option>${t}</option>`).join("");
+$("finder").onsubmit = e => {
+  e.preventDefault();
+  active = $("carType").value;
+  searchQuery = $("carSearch").value.trim().toLowerCase();
+  render();
+  $("fleet").scrollIntoView({behavior:"smooth"});
+};
 $("list").onclick = e => { const b = e.target.closest("[data-car]"); if(!b) return;
   cur = CARS.find(c => c.name === b.dataset.car);
   $("mt").textContent = cur.name; $("ms").textContent = range(cur) + " per day";
